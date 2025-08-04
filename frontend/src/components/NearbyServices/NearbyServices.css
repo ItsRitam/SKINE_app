@@ -1,0 +1,78 @@
+.nearby-services-container {
+  padding: 1rem;
+}
+
+.nearby-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.btn-back {
+  background: #f0f4ff;
+  border: 1px solid #d9e2ff;
+  color: #667eea;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+}
+
+.btn-back:hover {
+  background: #e5e9f7;
+}
+
+.locations-list {
+  max-height: 70vh;
+  overflow-y: auto;
+  padding-right: 8px;
+}
+
+.location-item {
+  display: flex;
+  gap: 1rem;
+  padding: 1rem;
+  border-bottom: 1px solid #f0f4ff;
+}
+
+.location-icon {
+  color: #667eea;
+}
+
+.location-details h5 {
+  margin: 0 0 0.25rem;
+  font-size: 1rem;
+}
+
+.location-details p {
+  margin: 0 0 0.5rem;
+  font-size: 0.875rem;
+  color: #555;
+}
+
+.map-link {
+  font-size: 0.875rem;
+  color: #667eea;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.map-link:hover {
+  text-decoration: underline;
+}
+
+.loading-services, .error-message {
+  text-align: center;
+  padding: 2rem;
+  color: #555;
+}
+
+@media (max-width: 768px) {
+  .locations-list {
+    max-height: 40vh; /* Adjust height for mobile view to prevent overflow */
+  }
+}

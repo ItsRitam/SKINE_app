@@ -1,0 +1,91 @@
+.dashboard {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.left-panel {
+  flex: 1 1 0;
+  min-width: 0;
+  /* other styles */
+}
+
+.right-panel {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  height: max-content; /* Adjust height based on content */
+}
+
+.panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #e5e7eb;
+  margin-bottom: 1rem;
+}
+
+.find-nearby-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.right-panel .results-scrollable {
+  flex: 1 1 0;
+  min-width: 0;
+  max-height: 100vh;
+  overflow-y: auto;
+  padding-right: 8px;
+  scrollbar-width: thin;
+  scrollbar-color: #667eea #f0f4ff;
+}
+
+.right-panel.results-scrollable::-webkit-scrollbar {
+  width: 8px;
+}
+.right-panel.results-scrollable::-webkit-scrollbar-thumb {
+  background: #667eea;
+  border-radius: 6px;
+}
+.right-panel.results-scrollable::-webkit-scrollbar-track {
+  background: #f0f4ff;
+  border-radius: 6px;
+}
+
+
+.results-scrollable::-webkit-scrollbar {
+  width: 8px;
+}
+.results-scrollable::-webkit-scrollbar-thumb {
+  background: #667eea;
+  border-radius: 6px;
+}
+.results-scrollable::-webkit-scrollbar-track {
+  background: #f0f4ff;
+  border-radius: 6px;
+}
+
+/* Responsive Design for Mobile */
+@media (max-width: 768px) {
+  .dashboard {
+    flex-direction: column;
+    height: 100vh; /* Make the dashboard fill the screen */
+    overflow: hidden; /* Prevent the main container from scrolling */
+  }
+
+  .left-panel {
+    flex: 0 0 auto; /* Let the left panel determine its own height and not shrink */
+    overflow-y: auto; /* Allow the left panel to scroll if its content is too tall */
+  }
+
+  .right-panel {
+    flex: 1 1 auto; /* Allow the right panel to grow and fill the remaining space */
+    min-height: 0; /* This is the critical property that enables scrolling in a flex child */
+    /* The existing 'display: flex' and 'flex-direction: column' are correctly inherited */
+  }
+
+  /* The '.results-scrollable' inherits the correct flex properties from the desktop styles to enable scrolling */
+}

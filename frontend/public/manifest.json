@@ -1,0 +1,8 @@
+{
+  "short_name": "SKIN-E",
+  "name": "SKIN-E: AI Skin Disease Analyzer",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#ffffff",
+  "background_color": "#ffffff"
+}
